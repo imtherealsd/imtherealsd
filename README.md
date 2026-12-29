@@ -60,3 +60,4 @@ Educational deep-learning prototype exploring Invasive Ductal Carcinoma (IDC) hi
 
 - **GitHub:** [https://github.com/imtherealsd](https://github.com/imtherealsd)
 - **LinkedIn:** [https://www.linkedin.com/in/shailendra-dande-1406b7271](https://www.linkedin.com/in/shailendra-dande-1406b7271)
+- **ORCID:** [https://orcid.org/0009-0009-7983-0608](https://orcid.org/0009-0009-7983-0608)
