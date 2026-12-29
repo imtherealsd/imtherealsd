@@ -1,83 +1,62 @@
-# Hi, I'm Shailendra Dande
+# Shailendra Dande
 
-### AI/ML Developer | Software Developer | Building Intelligent Solutions
+Final-year AI & Machine Learning Engineering student focused on applied AI, AI systems, security, and full-stack software development. Building practical tools and mobile applications under **SD Labs**.
 
-I'm a final-year Artificial Intelligence & Machine Learning engineering student passionate about building practical AI applications, intelligent software systems, and innovative web experiences.
+## Focus Areas
 
-I enjoy turning ideas into working products through experimentation, problem-solving, and continuous learning.
-
-- AI/ML applications and intelligent systems
-- Computer vision and deep learning
-- Full-stack development and AI integration
-- Developer tools, automation, and open-source projects
-
----
-
-## Tech Stack
-
-**Languages**
-- Python, JavaScript, HTML, CSS
-
-**AI & Machine Learning**
-- NumPy, Pandas, Scikit-learn, TensorFlow/PyTorch
-- Machine Learning, Deep Learning, Computer Vision
-
-**Development**
-- React, Next.js, Tailwind CSS
-- FastAPI, REST APIs
-
-**Databases & Cloud**
-- PostgreSQL, Supabase, Firebase
-- Git, GitHub, Linux, AWS fundamentals
-
----
+- **AI Systems & Security:** Low-latency security gateways, prompt-injection defense, schema enforcement, and audit pipelines
+- **AI & Machine Learning:** Computer vision (CNNs, Grad-CAM), NLP (TF-IDF, sentiment analysis), and LLM-powered workflows
+- **Full-Stack Development:** Python, FastAPI, TypeScript, React, Next.js, PostgreSQL, Supabase, and Firebase
+- **Applied Products:** Local-first and Android/web applications via Capacitor
 
 ## Featured Projects
 
-### AI Breast Cancer Detection
-A deep-learning project exploring breast cancer classification using CNNs, with Grad-CAM for model explainability.
+### [ContextShield](https://github.com/imtherealsd/ContextShield)
+Low-latency security gateway that inspects untrusted external context before AI agents consume it (`SAFE`, `SANITIZE`, `REVIEW`, `BLOCK`).
+- **Stack:** Python, FastAPI, PostgreSQL/Alembic, Next.js, LiveKit Voice, Docker, Gemini API, Moss
+- **Status:** Hackathon prototype (CI passing on `main`; frontend deployed at [frontend-sigma-green-56.vercel.app](https://frontend-sigma-green-56.vercel.app); backend health endpoint currently unavailable pending Railway investigation)
 
-**Focus:** Deep Learning · Computer Vision · Explainable AI
+### [CyberDesk](https://github.com/imtherealsd/CyberDesk)
+India-focused civic incident workspace turning cyber incident narratives and evidence into structured dossiers with human-in-the-loop verification.
+- **Stack:** Next.js 15.5, React 19, TypeScript, Supabase (PostgreSQL + RLS), Gemini API, Zod, Playwright
+- **Status:** Working prototype deployed at [cyberdesk-five.vercel.app](https://cyberdesk-five.vercel.app)
 
-### SkillSync AI
-An AI-powered skill-barter platform concept designed to connect people who want to exchange knowledge and learn from each other.
+### [AERIS](https://github.com/imtherealsd/AERIS)
+Urban air quality intelligence and response SPA covering forecasting, source attribution, enforcement workflows, and multilingual advisories.
+- **Stack:** Vite, React 19, TypeScript, Leaflet, Recharts, Open-Meteo API (with seeded demo datasets)
+- **Status:** Interactive v0.4 demo application
 
-**Focus:** AI Matchmaking · Web Development · Intelligent Systems
+### [Movie Review Sentiment Analysis](https://github.com/imtherealsd/movie-review-sentiment-analysis)
+End-to-end NLP classification pipeline trained on the deduplicated IMDb 50k dataset (`49,582` reviews) with leak-free preprocessing, keyword explainability, and a Streamlit UI.
+- **Measured test metrics:** `89.45%` accuracy, `89.63%` F1-score, `0.9623` ROC-AUC on 7,438 held-out test reviews
+- **Stack:** Python, scikit-learn, Pandas, Streamlit, pytest
 
-### AI-Driven Skill Gap Analyzer
-A project designed to analyze skills, identify potential skill gaps, and help users explore personalized learning pathways.
+### [MNIST Handwritten Digit Recognition](https://github.com/imtherealsd/mnist-handwritten-digit-recognition)
+CNN-based digit classifier with multi-digit segmentation, interactive Streamlit drawing canvas, image upload support, and unit tests.
+- **Measured test metric:** `99.34%` hold-out test accuracy on MNIST (10,000 samples)
+- **Stack:** Python, TensorFlow/Keras, Streamlit, pytest
 
-**Focus:** AI · Resume Analysis · Skill Intelligence
+### [Breast Cancer Classification AI](https://github.com/imtherealsd/breast-cancer-classification-ai)
+Educational deep-learning prototype exploring Invasive Ductal Carcinoma (IDC) histopathology image classification with Grad-CAM explainability.
+- **Note:** Educational prototype only; not clinically validated or intended for medical diagnosis.
+- **Stack:** Python, TensorFlow/Keras, OpenCV, Flask, HTML/CSS/JS
 
-### CyberDesk
-A cybersecurity-focused web application concept designed to improve the user experience of reporting and understanding digital incidents in India.
+## Other Active & Private Work
 
-**Focus:** Cybersecurity · Web Development · Supabase
+- **Mind Garden** ([repo](https://github.com/imtherealsd/mind-garden) | [live](https://mind-garden-gilt.vercel.app)) — Gamified mindfulness and breathing companion (React 19, Vite, Capacitor 8, Firebase)
+- **CalmClock** ([repo](https://github.com/imtherealsd/ClamClock) | [page](https://imtherealsd.github.io/ClamClock/)) — Offline focus timer and guided breathing app (Capacitor 8, Android)
+- **SkillSync AI** *(in development, private local repo)* — Skill-barter platform built with Express backend and Firebase emulator testing
+- **Pageora** *(in development, private local repo)* — Web publishing application built with Next.js and Supabase
+- **V.E.R.A. / JARVIS-AI** *(local prototype)* — Personal AI assistant interface built with Next.js and local model inference experiments
 
-### MoodFM
-An audio experience project focused on mood-based listening and a distinctive, tactile-inspired user interface.
+## Tech Stack
 
-**Focus:** Frontend Engineering · Audio Applications · Product Design
+- **Languages:** Python, TypeScript, JavaScript, SQL, HTML, CSS
+- **AI / ML:** TensorFlow/Keras, scikit-learn, NumPy, Pandas, OpenCV, Grad-CAM, Gemini API
+- **Web & Mobile:** React, Next.js, Vite, Tailwind CSS, FastAPI, Streamlit, Capacitor
+- **Data & Tooling:** PostgreSQL, Supabase, Firebase, Docker, Git, GitHub Actions, Playwright, pytest
 
----
+## Connect
 
-## Currently Exploring
-
-- Advanced Machine Learning and Deep Learning
-- Generative AI and LLM-powered applications
-- Computer Vision and Explainable AI
-- Full-stack product development
-- Cloud technologies and deployment
-- Open-source collaboration
-
----
-
-## Let's Connect
-
-- **GitHub:** https://github.com/imtherealsd
-- **LinkedIn:** www.linkedin.com/in/shailendra-dande-1406b7271
-- **Portfolio:** COMING SOON...!~
-
----
-
-*Building small projects today to create meaningful innovations tomorrow.*
+- **GitHub:** [https://github.com/imtherealsd](https://github.com/imtherealsd)
+- **LinkedIn:** [https://www.linkedin.com/in/shailendra-dande-1406b7271](https://www.linkedin.com/in/shailendra-dande-1406b7271)
